@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.55 system-ui,sans-serif;background:#f5f6fa;color:#202c4c}
+.container{max-width:1110px;width:92%;margin:auto}
+header{background:white;border-bottom:1px solid #e3e6ef}
+.nav,footer,.head,.actions,.nav strong,.person{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.nav{padding:20px 0}.nav strong{font-size:20px;letter-spacing:-.8px}
+a,button{color:#374da7;font-weight:600;cursor:pointer;text-decoration:none}
+button{border:0;background:none;font:inherit}
+button:hover,a:hover{text-decoration:underline}
+.eyebrow,small{font-size:11px;letter-spacing:1.7px;color:#435bb3;font-weight:750}
+.eyebrow{margin:46px 0 4px}
+h1,h2,p{margin:0}h1{font-size:clamp(32px,5vw,46px);letter-spacing:-2px;line-height:1.2}
+p,footer{color:#606982;margin:8px 0 0}
+.layout{display:grid;grid-template-columns:32% 1fr;gap:22px;margin:28px 0 14px}
+aside,section{border-radius:18px;background:white;border:1px solid #e2e6ef;padding:26px}
+h2{font-size:23px;letter-spacing:-.7px}aside h2{font-size:16px;margin:25px 0 8px}
+label{display:block;color:#49536b;font-size:14px;font-weight:600}
+select,input{display:block;margin-top:6px;width:100%;min-width:0;padding:11px;border:1px solid #ced5e6;border-radius:9px;font:inherit;font-size:16px;color:#202c4c;background:#fff}
+.person{width:100%;padding:14px 10px;border-radius:10px;color:#34415e;text-align:left;margin:3px 0;gap:4px}
+.person[aria-pressed=true]{background:#ebeffe;color:#2844ae;font-weight:700}
+.person span{font-size:13px}
+#mat,#status{font-size:13px;padding:6px 12px;border-radius:7px;background:#eef1f7;font-weight:650}
+.marks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0}
+.score{background:#eff3ff;padding:20px;border-radius:14px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px}
+.score p,progress{grid-column:1/-1;font-size:14px;margin:0;width:100%;accent-color:#445dc5}
+#average{display:block;font-size:30px;letter-spacing:-1px}
+#status{background:#d1f3e5;color:#15604c}#status.low{background:#ffe5cf;color:#7a3816}
+.actions{align-items:end;margin-top:26px}.actions label{max-width:165px}
+.primary{background:#4057bb;color:white;font-weight:650;padding:13px 20px;border-radius:10px}
+#feedback{color:#155142;margin-top:8px}footer{font-size:14px;margin-bottom:28px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.marks{grid-template-columns:repeat(2,1fr)}aside,section{padding:18px}.person{padding:9px}#students{max-height:163px;overflow:auto}.score{display:block}.score progress{margin:16px 0 6px}.score strong{margin-bottom:8px}.eyebrow{margin-top:26px}}

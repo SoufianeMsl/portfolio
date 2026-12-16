@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Organisez les stages, leurs dates et les évaluations depuis un tableau de bord local.">
+  <title>StageTrack · Suivi des stages</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><div class="bar wrap">
+    <a class="logo" href="#stages"><i aria-hidden="true"><b></b><b></b><b></b></i>StageTrack</a>
+    <nav aria-label="Vues"><a href="#stages">Stages</a><a href="#entreprises">Entreprises</a><a href="#notes">Notes</a></nav>
+    <a href="https://github.com/SoufianeMsl/stagetrack" class="source">GitHub ↗</a>
+  </div></header>
+  <main class="wrap">
+    <div class="line top"><div><small>ESPACE DE SUIVI</small><h1>Suivi des stages</h1></div>
+      <button id="add" class="primary">＋ Nouveau stage</button></div>
+    <section class="stats" aria-label="Filtrer par période" id="stats"></section>
+    <section class="list">
+      <div class="line tools"><h2 id="view"></h2><input id="search" type="search" placeholder="Rechercher un nom, une entreprise…" aria-label="Rechercher un nom ou une entreprise"></div>
+      <div id="results" aria-live="polite"></div>
+    </section>
+    <div class="line foot"><p id="local">Exemples fictifs · Modifications conservées dans ce navigateur.</p>
+      <button id="reset">Restaurer les exemples</button></div>
+  </main>
+  <dialog id="editor" aria-labelledby="heading">
+    <form id="record">
+      <div class="line"><h2 id="heading"></h2><button type="button" data-close aria-label="Fermer">✕</button></div>
+      <label>Stagiaire<input name="person" maxlength="60" required pattern=".*\S.*"></label>
+      <label>Entreprise<input name="company" maxlength="60" required pattern=".*\S.*"></label>
+      <label>Mission<input name="mission" maxlength="90" required pattern=".*\S.*"></label>
+      <div class="dates"><label>Début<input name="start" type="date" required></label><label>Fin<input name="end" type="date" required></label></div>
+      <label>Note sur 20 (facultatif)<input name="grade" type="number" step="0.25" min="0" max="20"></label>
+      <label>Observations<textarea name="memo" rows="3" maxlength="600"></textarea></label>
+      <div class="line"><button type="button" id="remove">Supprimer</button><button class="primary">Enregistrer</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

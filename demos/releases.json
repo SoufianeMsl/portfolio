@@ -1,0 +1,29 @@
+{
+  "stagetrack": {
+    "commit": "7dff7ff504cd7817a5d060e31bbadf35c88aed9d",
+    "paths": [
+      "index.html",
+      "login.html",
+      "notes.html",
+      "app.js",
+      "style.css"
+    ]
+  },
+  "skillbook": {
+    "commit": "f79d2918b051c9c3fa964ea6c84048e7a0caefa5",
+    "paths": [
+      "docs/index.html",
+      "docs/store.css",
+      "docs/store.js",
+      "docs/courses.js"
+    ]
+  },
+  "gestion-scolaire-ofppt": {
+    "commit": "f3e87f1ed29c87053507fd54f790568c0c83c609",
+    "paths": [
+      "docs/app.js",
+      "docs/index.html",
+      "docs/style.css"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Démo du suivi pédagogique. Testez le calcul des moyennes et le suivi des absences sur un groupe fictif.">
+  <title>Carnet de classe · Gestion scolaire</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <strong><svg aria-hidden="true" viewBox="0 0 32 32" width="32"><rect width="32" height="32" rx="9" fill="#475fca"/><path d="M7 9q5-1 9 2 4-3 9-2v14q-5-1-9 2-4-3-9-2zM16 11v14" stroke="white" stroke-width="1.7" fill="none"/></svg>Carnet de classe</strong>
+      <a href="https://github.com/SoufianeMsl/gestion-scolaire-ofppt#installation">Application Python ↗</a>
+    </div>
+  </header>
+  <main class="container">
+    <p class="eyebrow">DÉVELOPPEMENT DIGITAL &nbsp; / &nbsp; DD101</p>
+    <h1>Suivi pédagogique</h1>
+    <p>Projet étudiant à l’OFPPT · Démonstration avec des données fictives</p>
+    <div class="layout">
+      <aside>
+        <label for="module">Module</label>
+        <select id="module"><option>Développement web</option><option>Bases de données</option></select>
+        <h2>Stagiaires</h2>
+        <div id="students"></div>
+      </aside>
+      <section aria-labelledby="student">
+        <div class="head"><h2 id="student"></h2><span id="mat"></span></div>
+        <form>
+          <div class="marks">
+            <label>CC 1<input type="number" min="0" max="20" step=".01" required></label>
+            <label>CC 2<input type="number" min="0" max="20" step=".01" required></label>
+            <label>CC 3<input type="number" min="0" max="20" step=".01" required></label>
+            <label>EFM<input type="number" min="0" max="20" step=".01" required></label>
+          </div>
+          <div class="score" aria-live="polite">
+            <div><small>MOYENNE DU MODULE</small><strong id="average"></strong></div><span id="status"></span>
+            <progress max="20" value="0" aria-label="Note sur vingt"></progress>
+            <p>Les trois contrôles comptent pour un tiers et l’examen final pour deux tiers. Le module est validé à partir de 10/20.</p>
+          </div>
+          <div class="actions"><label>Absences (heures)<input type="number" min="0" max="500" required></label>
+            <button class="primary">Enregistrer les résultats</button></div>
+          <div id="feedback" role="status"></div>
+        </form>
+      </section>
+    </div>
+    <footer><span>Les résultats restent dans votre navigateur.</span><button id="reset">Réinitialiser la démo</button></footer>
+  </main>
+</body>
+</html>

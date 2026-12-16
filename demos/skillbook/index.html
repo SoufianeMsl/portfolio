@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explorez les formations de la boutique de démonstration Skillbook et testez le panier.">
+  <title>Skillbook · Catalogue de formations</title>
+  <link rel="stylesheet" href="store.css">
+  <script src="courses.js" defer></script>
+  <script src="store.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap row">
+    <a class="brand" href="./"><svg width="34" height="32" viewBox="0 0 34 32" fill="currentColor" aria-hidden="true"><path d="M1 8 16 1v23L1 31zM18 8 33 1v23l-15 7z"/></svg>skillbook</a>
+    <div class="nav"><a href="https://github.com/SoufianeMsl/skillbook">Code source ↗</a>
+      <button id="cart">Panier <b id="count">0</b></button>
+    </div>
+  </div></header>
+  <main class="wrap">
+    <section>
+      <span class="label">SKILLBOOK ACADEMY &nbsp; / &nbsp; BOUTIQUE DÉMO</span>
+      <h1>Quel sera votre<br>prochain <em>projet ?</em></h1>
+      <p>Explorez le catalogue et composez votre sélection. Les prix sont fictifs et aucune commande réelle ne sera passée.</p>
+    </section>
+    <div class="row controls">
+      <div id="categories" role="group" aria-label="Filtrer par thème"></div>
+      <input type="search" id="search" placeholder="Rechercher une formation" aria-label="Rechercher une formation">
+    </div>
+    <div id="catalog" aria-live="polite"></div>
+  </main>
+  <footer class="wrap row">Skillbook Academy · Projet de Soufiane Moslih<a href="https://soufianemsl.github.io/portfolio/">Portfolio ↗</a></footer>
+  <dialog aria-labelledby="heading">
+    <div class="row"><h2 id="heading"></h2><button aria-label="Fermer" id="close">✕</button></div>
+    <div id="panel"></div>
+  </dialog>
+</body>
+</html>
