@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="272" viewBox="0 0 1152 272" role="img" aria-labelledby="title desc">
+  <title id="title">Soufiane Moslih</title>
+  <desc id="desc">Développeur web full stack junior à Casablanca, Maroc</desc>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.6" fill="#95b6ff" opacity=".3"/>
+    </pattern>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#739bff"/><stop offset=".8" stop-color="#3b6cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1152" height="272" rx="24" fill="#0f1b3d"/>
+  <rect x="747" width="405" height="272" rx="24" fill="url(#dots)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <circle cx="64" cy="61" r="7" fill="#ff5f79"/>
+    <text x="85" y="68" font-size="21" font-weight="bold" letter-spacing="3" fill="#b3c9ff">CASABLANCA, MAROC</text>
+    <text x="54" y="155" font-size="79" font-weight="bold" letter-spacing="-3" fill="#fff">Soufiane Moslih<tspan fill="#ff5f79">.</tspan></text>
+    <text x="58" y="217" font-size="36" fill="#e8eeff">Développeur web full stack junior</text>
+  </g>
+  <g transform="translate(939 93)" stroke-linejoin="round">
+    <path d="M-126 87 0 23 126 87 0 151Z" fill="#15295c" stroke="#638eff" stroke-width="3"/>
+    <path d="M-126 57 0 -7 126 57 126 68 0 132 -126 68Z" fill="#9d2848"/>
+    <path d="M-126 57 0 -7 126 57 0 121Z" fill="#ff4d6a"/>
+    <path d="M-126 0 0 -64 126 0 126 15 0 79 -126 15Z" fill="#2045b3"/>
+    <path d="M0 64 126 0 126 15 0 79Z" fill="#2a56da"/>
+    <path d="M-126 0 0 -64 126 0 0 64Z" fill="url(#blue)" stroke="#96b6ff" stroke-width="2"/>
+    <path d="M-33 -14 -62 0 -33 14 M11 -25 -11 25 M33 -14 62 0 33 14" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

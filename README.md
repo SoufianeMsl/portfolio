@@ -2,7 +2,7 @@
 
 Développeur web Full Stack junior à Casablanca, disponible pour des missions freelance sur place ou à distance.
 
-[**Visiter le portfolio ↗**](https://soufianemsl.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/soufiane-moslih-3214423a3/) · [GitHub](https://github.com/SoufianeMsl)
+[**Visiter le portfolio ↗**](https://soufianemsl.github.io/portfolio/) · [À propos de moi](profile/) · [LinkedIn](https://www.linkedin.com/in/soufiane-moslih-3214423a3/) · [GitHub](https://github.com/SoufianeMsl)
 
 ## Projets présentés
 
